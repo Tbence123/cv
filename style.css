@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 16px;
+    background-color: #eef2f0;
+    color: #2f3e46;
+}
+
+header {
+    background-image: url('images/hatterkep.jpg');
+    background-size: cover;
+    background-color: #2f3e46;
+    color: #ffffff;
+    padding: 30px 40px;
+    text-align: left;
+}
+
+header h1 {
+    margin: 0 0 5px 0;
+    font-size: 2.2;
+    text-transform: uppercase;
+}
+
+nav {
+    width: 625px;
+    background-color: #52796f;
+    padding: 25px 15px;
+    align-items: center;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+}
+
+.menu li a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 12px;
+    border: 1px solid #ffffff;
+    text-align: center;
+}
+
+main {
+    padding: 30px 40px;
+}
+
+section {
+    background-color: #ffffff;
+    margin-bottom: 25px;
+    padding: 20px;
+    border: 1px solid #cad2c5;
+}
+
+section h2 {
+    color: #354f52;
+}
+
+.szemelyes-tartalom {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.profilkep {
+    width: 140px;
+    height: 140px;
+    border: 2px solid #52796f;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th,
+table td {
+    border: 1px solid #cad2c5;
+    padding: 10px;
+    text-align: left;
+}
+
+table th {
+    background-color: #52796f;
+    color: #ffffff;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+
+footer {
+    background-color: #2f3e46;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+}
